@@ -1,0 +1,614 @@
+/* Import Font Google Untuk D'HAF*/
+@import url("https://fonts.googleapis.com/css2?family=Matemasie&family=Rye&family=Trade+Winds&display=swap");
+
+/* Style css */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  background-image: linear-gradient(rgba(0, 5, 15, 0.1), rgba(0, 5, 15, 0.1)),
+    url("../gambar/background.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  color: #333;
+}
+
+.header > div,
+.header .nav {
+  margin: 0;
+}
+
+.header {
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  width: 100%;
+}
+
+.header-text {
+  text-align: left;
+  padding-left: 20px;
+  font-size: x-large;
+  color: #003366;
+  font-family: "Trade Winds", serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  margin: 0;
+}
+
+.logo {
+  justify-content: center;
+  display: inline-block;
+}
+.logo img {
+  margin-left: 150px;
+  max-width: 50px;
+  height: 50px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #003366;
+  font-weight: bold;
+  line-height: 60px;
+  padding: 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover {
+  transform: scale(1.1);
+  color: white;
+}
+
+.nav-link.active {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.member-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+}
+.member-bio {
+  margin-top: 10px;
+  text-align: justify;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.member-name {
+  margin-top: 10px;
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+  font-size: larger;
+}
+
+.main-content {
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-content-menu {
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.team-member {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+  flex-wrap: wrap;
+}
+
+
+
+.team-member-left {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  transition: box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px;
+  width: 350px;
+  height: 400px;
+  perspective: 1000px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.team-member-left:hover {
+  transform: rotateY(10deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.introduction {
+  font-family: "Segoe UI", sans-serif;
+  text-align: justify;
+  margin: 20px;
+  font-size: 1.2em;
+}
+
+.social-icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+.contact-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.contact-button:hover {
+  background-color: #0056b3;
+}
+
+.project-description,
+.testimonials {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.welcome-title {
+  font-size: 32px;
+  text-align: center;
+  color: #ffd700;
+}
+
+.description {
+  margin-bottom: 15px;
+  font-size: larger;
+}
+
+.promo-title {
+  font-size: 22px;
+  color: #800000;
+  margin-top: 20px;
+}
+
+.destination-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.destination-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 23%;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.destination-card:hover {
+  transform: scale(1.05);
+}
+
+.book-ticket {
+  font-family: "Segoe UI", sans-serif;
+  font-size: medium;
+  display: block;
+  margin: 10px 5px;
+  padding: 10px 20px;
+  background-color: #2c45b8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.book-ticket:hover {
+  transform: scale(1.05);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.destination-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.destination-name {
+  font-size: 18px;
+  margin: 10px;
+}
+
+.destination-description {
+  margin: 10px;
+}
+
+.destination-price {
+  margin: 10px;
+  font-weight: bold;
+}
+
+.promo-text {
+  font-weight: bold;
+  color: #800000;
+}
+
+.footer {
+  text-align: center;
+  padding: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  color: #003366;
+  bottom: 0;
+  width: 98.5%;
+  font-family: "Trade Winds", serif;
+}
+
+.secondary-color {
+  color: #4b4b4b;
+}
+
+.accent-color {
+  color: #b8860b;
+}
+
+.neutral-background {
+  background-color: #d3d3d3;
+}
+
+.highlight-background {
+  background-color: #2e4a2e;
+}
+
+.logo-section {
+  font-size: 24px;
+}
+
+.navigation {
+  margin-top: 10px;
+}
+
+.nav-item {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-item:hover {
+  text-decoration: underline;
+}
+
+.greeting-title {
+  font-size: 28px;
+  color: #333;
+}
+
+.intro-text {
+  font-size: 16px;
+  color: #666;
+}
+
+.highlight-title {
+  font-size: 24px;
+  margin-top: 20px;
+  color: #333;
+}
+
+.destination-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.destination-item {
+  flex: 1 1 45%;
+  margin: 10px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .destination-item {
+    flex: 1 1 100%;
+  }
+}
+
+.destination-title {
+  font-size: 22px;
+  color: #333;
+  margin-top: 15px;
+}
+
+.destination-info {
+  font-size: 16px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.promotion-text {
+  margin-top: 10px;
+}
+
+.closing-text {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333;
+}
+
+.destination-card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.button {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  height: auto;
+}
+
+.modal-content input {
+  width: 100%;
+  height: 30px;
+}
+
+.modal-content pre {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.close-button {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.tables-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+.jadwal {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  background-color: rgba(255, 255, 255, 0.5);
+  width: 100%;
+}
+
+.jadwal,
+.tabel-jadwal {
+  margin: 20px 20px;
+  justify-content: center;
+  text-align: center;
+  border-collapse: collapse;
+  width: 90%;
+  background-color: white;
+}
+
+.tabel-jadwal td,
+.tabel-jadwal th {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.schedule-table {
+  border-collapse: collapse;
+  width: 20%;
+}
+
+@media print {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  .booking-confirmation {
+    width: 100%;
+    page-break-inside: avoid;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+.booking-info {
+  width: 100%;
+  min-height: auto;
+  overflow: visible;
+}
+
+.booking-info th,
+.schedule-table th,
+.booking-info td,
+.schedule-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.booking-info th,
+.schedule-table th {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.booking-confirmation {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  max-width: 80%;
+  min-height: 700px;
+  margin: 20px auto;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.logo-pesanan img {
+  width: 60px;
+  height: auto;
+}
+
+.booking-confirmation p {
+  font-family: "Segoe UI", sans-serif;
+  font-size: large;
+  text-align: center;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 10px;
+}
+
+.booking-confirmation h3 {
+  text-align: center;
+  color: #333;
+}
+
+.booking-details pre {
+  font-size: 16px;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.booking-details strong {
+  color: #555;
+}
+
+.booking-footer {
+  text-align: center;
+  margin-top: 100px;
+  font-style: italic;
+  color: #777;
+}
+
+.cetak {
+  width: 47%;
+  display: grid;
+  place-items: center;
+}
+
+.tombol-cetak:hover {
+  transform: rotateY(10deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transform: scale(1.05);
+}
+
+.tombol-cetak {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.slideshow-container {
+  position: relative;
+  max-width: 100%;
+  margin: auto;
+  overflow: hidden;
+}
+
+.destination-img {
+  width: 100%;
+  height: 350px;
+  display: none;
+  border-radius: 15px;
+  object-fit: cover;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.destination-img.active {
+  opacity: 1;
+}
+
+.destination-img.exit {
+  opacity: 0;
+}
+
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}

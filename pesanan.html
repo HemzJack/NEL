@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informasi Pemesanan</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  </head>
+  <body class="body">
+    <header class="header">
+      <div>
+        <p class="header-text">D'HAF | Tour & Travel</p>
+      </div>
+      <div class="logo">
+        <img src="logo.png" width="200" height="80" alt="logo" />
+      </div>
+      <div class="content" id="content-area">
+        <nav class="nav">
+          <a href="index.html" class="nav-link" data-name="BERANDA">BERANDA</a>
+          <a href="destinasi.html" class="nav-link" data-name="DESTINASI"
+            >DESTINASI</a
+          >
+          <a href="reservasi.html" class="nav-link" data-name="RESERVASI"
+            >RESERVASI</a
+          >
+          <a href="pesanan.html" class="nav-link" data-name="PESANAN"
+            >PESANAN</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <p class="description">
+        Berikut adalah informasi pemesanan yang telah Anda lakukan.
+      </p>
+
+      <div class="tables-container">
+        <div id="booking-info" class="booking-info">
+        </div>
+        <table class="tabel-jadwal">
+          <thead>
+            <tr>
+              <th>Destinasi</th>
+              <th>Tanggal Keberangkatan</th>
+              <th>Waktu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="destinasi">Bali</td>
+              <td>01 Januari 2026</td>
+              <td>08:00 WIB</td>
+            </tr>
+            <tr>
+              <td class="destinasi">Yogyakarta</td>
+              <td>02 Januari 2026</td>
+              <td>09:00 WIB</td>
+            </tr>
+            <tr>
+              <td class="destinasi">Raja Ampat</td>
+              <td>03 Januari 2026</td>
+              <td>10:00 WIB</td>
+            </tr>
+            <tr>
+              <td class="destinasi">Danau Toba</td>
+              <td>04 Januari 2026</td>
+              <td>11:00 WIB</td>
+            </tr>
+            <tr>
+              <td class="destinasi">Pulau Komodo</td>
+              <td>05 Januari 2026</td>
+              <td>12:00 WIB</td>
+            </tr>
+            <tr>
+              <td class="destinasi">Gunung Bromo</td>
+              <td>06 Januari 2026</td>
+              <td>05:00 WIB</td>
+            </tr>
+            <tr>
+              <td class="destinasi">Labuan Bajo</td>
+              <td>07 Januari 2026</td>
+              <td>07:00 WIB</td>
+            </tr>
+            <tr>
+              <td class="destinasi">Pulau Seribu</td>
+              <td>08 Januari 2026</td>
+              <td>06:30 WIB</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cetak">
+        <button id="download-button" class="tombol-cetak">Cetak Invoice</button>
+      </div>
+
+      <div id="booking-form" style="display: none">
+        <h3>Form Pemesanan</h3>
+        <label for="name">Nama:</label>
+        <input type="text" id="name" required />
+        <label for="quantity">Jumlah Tiket:</label>
+        <input type="number" id="quantity" value="1" min="1" required />
+        <p id="ticket-price">Harga Tiket: Rp 0</p>
+        <button id="submit-booking">Pesan</button>
+        <button id="cancel-booking">Batal</button>
+      </div>
+
+      <div id="destination-image" style="display: none">
+        <img
+          id="image"
+          src=""
+          alt="Gambar Destinasi"
+          style="width: 100%; max-width: 600px"
+        />
+      </div>
+    </main>
+
+    <footer class="footer">&copy; 2025 D'HAF Official</footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const bookingInfoDisplay = document.getElementById("booking-info");
+        const bookingInfo = localStorage.getItem("bookingInfo");
+
+        if (bookingInfo) {
+          const info = JSON.parse(bookingInfo);
+          bookingInfoDisplay.innerHTML = `
+        <div class="booking-confirmation">
+            <!-- Tambahkan logo di sini -->
+            <div style="text-align: left; margin-bottom: 0;">
+                <img src="logo.png" alt="Logo D'HAF" style="width: 90px; height: auto;">
+            </div>
+            <p style="text-align: center; font-size: 1.5em; font-weight: bold; padding-top: 0; padding-bottom: 0;">INVOICE</p>
+            <p style="text-align: center; font-size: 1em; padding-top: 0; padding-bottom: 0;">D'HAF | Tour & Travel</p>                    
+            <hr>
+            <br>
+            <div class="booking-details">
+                <pre>Nama             : ${info.name}</pre>
+                <pre>Nomor Telepon    : ${info.phone}</pre>
+                <pre>Email            : ${info.email}</pre>                    
+                <pre>Destinasi        : ${info.destination}</pre>
+                <pre>Keberangkatan    : ${info.departureDate}</pre>
+                <pre>Jumlah Tiket     : ${info.quantity}</pre>
+                <pre>Total Harga      : Rp ${info.totalPrice.toLocaleString()}</pre>
+                <br>
+                <hr>
+                <pre style="text-align: center;">Semoga anda selamat sampai tujuan!</pre>
+                <br><br>
+                <pre style="text-align: right; padding-right: 50px;  margin-top: 0; margin-bottom: 0;">Customer Service</pre>
+                <div style="text-align: right; margin-top: 5px; margin-bottom: 2px; margin-right: 30px;">
+                    <img src="tanda-tangan.png" alt="tanda tangan" style="width: 150px; height: auto;">
+                </div>
+                <pre style="text-align: right; padding-right: 10px;  margin-top: 0; margin-bottom: 0;">Bara</pre>
+                </div>
+        </div>
+    `;
+        } else {
+          bookingInfoDisplay.innerHTML = `<p>Tidak ada informasi pemesanan yang ditemukan.</p>`;
+        }
+      });
+
+      document
+        .getElementById("download-button")
+        .addEventListener("click", function () {
+          const bookingInfo = document.getElementById("booking-info");
+          console.log(bookingInfo.innerHTML);
+
+          if (!bookingInfo.innerHTML.trim()) {
+            alert("Tidak ada informasi pemesanan yang tersedia untuk diunduh.");
+            return;
+          }
+
+          const options = {
+            margin: 0.5,
+            filename: "INVOICE-D'HAF.pdf",
+            image: { type: "jpeg", quality: 0.98 },
+            html2canvas: {
+              scale: 5,
+              useCORS: true,
+              scrollY: 0,
+              windowWidth: document.documentElement.scrollWidth,
+              windowHeight: document.documentElement.scrollHeight,
+            },
+            jsPDF: { unit: "in", format: "a4", orientation: "portrait" },
+          };
+
+          setTimeout(() => {
+            html2pdf().from(bookingInfo).set(options).save();
+          }, 1000);
+        });
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

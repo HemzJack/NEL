@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservasi Tiket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body"></body>
+
+    <header class="header">
+        <div>
+            <p class="header-text">D'HAF | Tour & Travel</p>
+        </div>
+        <div class="logo">
+                <img src = "logo.png" width="200" height="80" alt="logo">
+        </div>
+        <div class="content" id="content-area">
+            <nav class="nav">
+                <a href="index.html" class="nav-link" data-name="BERANDA">BERANDA</a>
+                <a href="destinasi.html" class="nav-link" data-name="DESTINASI">DESTINASI</a>
+                <a href="reservasi.html" class="nav-link" data-name="RESERVASI">RESERVASI</a>
+                <a href="pesanan.html" class="nav-link" data-name="PESANAN">PESANAN</a>
+            </nav>
+            </div>
+    </header>
+
+    <main class="main-content">
+        
+        <h3 class="promo-title">Ayo reservasi tempat yang anda inginkan !</h3>
+        <p>
+            Jangan lewatkan kesempatan untuk menjelajahi keindahan Indonesia yang menakjubkan! Dengan berbagai destinasi menarik mulai dari pantai eksotis di Bali hingga keajaiban alam di Taman Nasional Komodo, setiap sudut negeri ini menawarkan pengalaman yang tak terlupakan. 
+            Dapatkan pengalaman berharga bersama keluarga dan teman, serta ciptakan kenangan indah yang akan dikenang selamanya. 
+            Segera hubungi kami untuk informasi lebih lanjut dan pastikan tempat Anda sebelum kehabisan! Liburan impian Anda menanti!
+        </p>
+        <div class="destination-container">
+            <div class="destination-card">
+                <img src="Bali.jpg" alt="Bali" class="destination-image">
+                <h4 class="destination-name">Bali</h4>
+                <p class="destination-description">Pulau dengan pantai yang indah dan budaya yang kaya.</p>
+                <p class="destination-price">Harga Tiket: Rp 400.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+            <div class="destination-card">
+                <img src="Candi Yogyakarta.jpg" alt="Yogyakarta" class="destination-image">
+                <h4 class="destination-name">Yogyakarta</h4>
+                <p class="destination-description">Kota budaya dengan candi-candi bersejarah dan seni tradisional.</p>
+                <p class="destination-price">Harga Tiket: Rp 300.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+            <div class="destination-card">
+                <img src="Raja Ampat.jpg" alt="Raja Ampat" class="destination-image">
+                <h4 class="destination-name">Raja Ampat</h4>
+                <p class="destination-description">Surga bawah laut dengan keanekaragaman hayati yang luar biasa.</p>
+                <p class="destination-price">Harga Tiket: Rp 1.000.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+            <div class="destination-card">
+                <img src="Danau Toba.jpg" alt="Danau Toba" class="destination-image">
+                <h4 class="destination-name">Danau Toba</h4>
+                <p class="destination-description">Danau vulkanik terbesar di dunia dengan pemandangan yang menakjubkan.</p>
+                <p class="destination-price">Harga Tiket: Rp 600.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+            <div class="destination-card">
+                <img src="Pulau Komodo.jpg" alt="Pulau Komodo" class="destination-image">
+                <h4 class="destination-name">Pulau Komodo</h4>
+                <p class="destination-description">Rumah bagi komodo, kadal terbesar di dunia.</p>
+                <p class="destination-price">Harga Tiket: Rp 750.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+            <div class="destination-card">
+                <img src="Gunung Bromo.jpg" alt="Gunung Bromo" class="destination-image">
+                <h4 class="destination-name">Gunung Bromo</h4>
+                <p class="destination-description">Gunung berapi yang terkenal dengan pemandangan matahari terbitnya.</p>
+                <p class="destination-price">Harga Tiket: Rp 350.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+            <div class="destination-card">
+                <img src="Labuan Bajo.jpg" alt="Labuan Bajo" class="destination-image">
+                <h4 class="destination-name">Labuan Bajo</h4>
+                <p class="destination-description">Pintu gerbang menuju Taman Nasional Komodo dan keindahan alam yang menakjubkan.</p>
+                <p class="destination-price">Harga Tiket: Rp 800.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+            <div class="destination-card">
+                <img src="Pulau Seribu.jpg" alt="Pulau Seribu" class="destination-image">
+                <h4 class="destination-name">Pulau Seribu</h4>
+                <p class="destination-description">Kumpulan pulau yang indah dengan pantai berpasir putih dan air jernih.</p>
+                <p class="destination-price">Harga Tiket: Rp 200.000</p>
+                <button class="book-ticket">Pesan Tiket</button>
+            </div>
+        </div>
+
+
+        <div id="booking-form" class="booking-form" style="display: none;">
+            <div class="modal-content">
+                <span class="close-button" id="close-button">&times;</span>
+                <h3>Form Pemesanan Tiket</h3>
+                <img id="destination-image" src="" alt="Gambar Destinasi" style="display: none; width: 100%; height: auto; margin-bottom: 10px;">
+                
+                <label for="name"><pre>Nama:</pre></label>
+                <input type="text" id="name" required>
+                
+                <label for="phone"><pre>Nomor Telepon:</pre></label>
+                <input type="tel" id="phone" required>
+                
+                <label for="email"><pre>Email:</pre></label>
+                <input type="email" id="email" required>
+                
+                <label for="quantity"><br><pre>Jumlah tiket:</pre></label>
+                <input type="number" id="quantity" min="1" required>
+                
+                <label for="destination"><pre>Destinasi:</pre></label>
+                <input type="text" id="destination" readonly>
+                
+                <label for="departure-date"><pre>Tanggal Keberangkatan:</pre></label>
+                <input type="text" id="departure-date" readonly>
+                
+                <br><br>
+                <button id="submit-booking">Pesan Tiket</button>
+                <button id="cancel-booking">Batal</button>
+            </div>
+        </div>
+        <h3 class="promo-title">Informasi jadwal keberangkatan</h3>
+        <div class="jadwal">
+            <table class="tabel-jadwal">
+                <thead>
+                    <tr>
+                        <th>Destinasi</th>
+                        <th>Tanggal Keberangkatan</th>
+                        <th>Waktu</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="destinasi">Bali</td>
+                        <td>01 Januari 2026</td>
+                        <td>08:00 WIB</td>
+                    </tr>
+                    <tr>
+                        <td class="destinasi">Yogyakarta</td>
+                        <td>02 Januari 2026</td>
+                        <td>09:00 WIB</td>
+                    </tr>
+                    <tr>
+                        <td class="destinasi">Raja Ampat</td>
+                        <td>03 Januari 2026</td>
+                        <td>10:00 WIB</td>
+                    </tr>
+                    <tr>
+                        <td class="destinasi">Danau Toba</td>
+                        <td>04 Januari 2026</td>
+                        <td>11:00 WIB</td>
+                    </tr>
+                    <tr>
+                        <td class="destinasi">Pulau Komodo</td>
+                        <td>05 Januari 2026</td>
+                        <td>12:00 WIB</td>
+                    </tr>
+                    <tr>
+                        <td class="destinasi">Gunung Bromo</td>
+                        <td>06 Januari 2026</td>
+                        <td>05:00 WIB</td>
+                    </tr>
+                    <tr>
+                        <td class="destinasi">Labuan Bajo</td>
+                        <td>07 Januari 2026</td>
+                        <td>07:00 WIB</td>
+                    </tr>
+                    <tr>
+                        <td class="destinasi">Pulau Seribu</td>
+                        <td>08 Januari 2026</td>
+                        <td>06:30 WIB</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>   
+
+    </main>
+
+    <footer class="footer">
+        &copy; 2025 D'HAF Official
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

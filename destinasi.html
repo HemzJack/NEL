@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destinasi Wisata</title>
+    <link rel="stylesheet" href="style.css" />
+
+  </head>
+  <body class="body">
+    <header class="header">
+      <div>
+        <p class="header-text">D'HAF | Tour & Travel</p>
+      </div>
+      <div class="logo">
+        <img src="logo.png" width="200" height="80" alt="logo" />
+      </div>
+      <div class="content" id="content-area">
+        <nav class="nav">
+          <a href="index.html" class="nav-link" data-name="BERANDA">BERANDA</a>
+          <a href="destinasi.html" class="nav-link" data-name="DESTINASI"
+            >DESTINASI</a
+          >
+          <a href="reservasi.html" class="nav-link" data-name="RESERVASI"
+            >RESERVASI</a
+          >
+          <a href="pesanan.html" class="nav-link" data-name="PESANAN"
+            >PESANAN</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <h3 class="highlight-title">Destinasi Wisata Menarik di Indonesia</h3>
+      <p style="font-size: larger">
+        Jelajahi keindahan Indonesia, negara kepulauan yang kaya akan budaya dan
+        alam. Dari pantai eksotis di Bali dan Nusa Penida hingga keajaiban alam
+        Taman Nasional Komodo dan Gunung Bromo, Indonesia menawarkan pengalaman
+        tak terlupakan bagi setiap pelancong. Kunjungi Yogyakarta untuk
+        menikmati seni dan budaya, serta saksikan keindahan Candi Borobudur dan
+        Prambanan. Rencanakan liburan Anda sekarang dan temukan pesona luar
+        biasa yang ditawarkan oleh Indonesia. <br /><br />
+      </p>
+      <div class="destination-list">
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="Bali1.jpg"
+              alt="Bali"
+              class="destination-img slide"
+            />
+            <img
+              src="Bali2.jpg"
+              alt="Bali"
+              class="destination-img slide"
+            />
+            <img
+              src="Bali3.jpg"
+              alt="Bali"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Bali</h4>
+          <p class="destination-info">
+            Pulau dengan pantai yang indah dan budaya yang kaya.
+          </p>
+          <p class="promotion-text">
+            Dikenal sebagai "Pulau Dewata", Bali terkenal dengan
+            pantai-pantainya yang indah, budaya yang kaya, dan festival yang
+            meriah.
+          </p>
+        </div>
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="Yogya1.jpg"
+              alt="Yogyakarta"
+              class="destination-img slide"
+            />
+            <img
+              src="Yogya2.jpg"
+              alt="Yogyakarta"
+              class="destination-img slide"
+            />
+            <img
+              src="Yogya3.jpg"
+              alt="Yogyakarta"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Yogyakarta</h4>
+          <p class="destination-info">
+            Kota budaya dengan candi-candi bersejarah dan seni tradisional.
+          </p>
+          <p class="promotion-text">
+            Sering disebut sebagai "Kota Pelajar", Yogyakarta terkenal dengan
+            warisan budayanya yang kaya, termasuk candi-candi bersejarah seperti
+            Candi Borobudur dan Prambanan.
+          </p>
+        </div>
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="Raja Ampat1.jpg"
+              alt="Raja Ampat"
+              class="destination-img slide"
+            />
+            <img
+              src="Raja Ampat2.jpg"
+              alt="Raja Ampat"
+              class="destination-img slide"
+            />
+            <img
+              src="Raja Ampat3.jpg"
+              alt="Raja Ampat"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Raja Ampat</h4>
+          <p class="destination-info">
+            Surga bawah laut dengan keanekaragaman hayati yang luar biasa.
+          </p>
+          <p class="promotion-text">
+            Dikenal sebagai "Surga Bawah Laut", Raja Ampat terkenal dengan
+            keanekaragaman hayati yang luar biasa dan pemandangan bawah laut
+            yang menakjubkan.
+          </p>
+        </div>
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="Danau Toba1.jpg"
+              alt="Danau Toba"
+              class="destination-img slide"
+            />
+            <img
+              src="Danau Toba2.jpg"
+              alt="Danau Toba"
+              class="destination-img slide"
+            />
+            <img
+              src="Danau Toba3.jpg"
+              alt="Danau Toba"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Danau Toba</h4>
+          <p class="destination-info">
+            Danau vulkanik terbesar di dunia dengan pemandangan yang
+            menakjubkan.
+          </p>
+          <p class="promotion-text">
+            Merupakan danau vulkanik terbesar di dunia, Danau Toba dikenal
+            dengan pemandangan alamnya yang spektakuler dan budaya Batak yang
+            kaya.
+          </p>
+        </div>
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="pulau-komodo1.jpeg"
+              alt="Pulau Komodo"
+              class="destination-img slide"
+            />
+            <img
+              src="pulau-komodo2.jpg"
+              alt="Pulau Komodo"
+              class="destination-img slide"
+            />
+            <img
+              src="pulau-komodo3.jpg"
+              alt="Pulau Komodo"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Pulau Komodo</h4>
+          <p class="destination-info">
+            Rumah bagi komodo, kadal terbesar di dunia.
+          </p>
+          <p class="promotion-text">
+            Dikenal sebagai rumah bagi komodo, kadal terbesar di dunia, Pulau
+            Komodo menjadi daya tarik utama bagi para petualang dan pecinta
+            alam.
+          </p>
+        </div>
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="gunung-bromo1.jpg"
+              alt="Gunung Bromo"
+              class="destination-img slide"
+            />
+            <img
+              src="gunung-bromo2.jpg"
+              alt="Gunung Bromo"
+              class="destination-img slide"
+            />
+            <img
+              src="gunung-bromo3.avif"
+              alt="Gunung Bromo"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Gunung Bromo</h4>
+          <p class="destination-info">
+            Gunung berapi yang terkenal dengan pemandangan matahari terbitnya.
+          </p>
+          <p class="promotion-text">
+            Terkenal dengan pemandangan matahari terbit yang menakjubkan, Gunung
+            Bromo adalah salah satu gunung berapi paling ikonik di Indonesia.
+          </p>
+        </div>
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="Labuan Bajo1.jpg"
+              alt="Labuan Bajo"
+              class="destination-img slide"
+            />
+            <img
+              src="Labuan Bajo2.jpg"
+              alt="Labuan Bajo"
+              class="destination-img slide"
+            />
+            <img
+              src="Labuan Bajo3.jpg"
+              alt="Labuan Bajo"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Labuan Bajo</h4>
+          <p class="destination-info">
+            Pintu gerbang menuju Taman Nasional Komodo dan keindahan alam yang
+            menakjubkan.
+          </p>
+          <p class="promotion-text">
+            Dikenal sebagai pintu gerbang menuju Taman Nasional Komodo, Labuan
+            Bajo terkenal dengan keindahan alamnya yang mempesona.
+          </p>
+        </div>
+        <div class="destination-item">
+          <div class="slideshow-container">
+            <img
+              src="pulau-seribu1.jpg"
+              alt="Pulau Seribu"
+              class="destination-img slide"
+            />
+            <img
+              src="pulau-seribu2.jfif"
+              alt="Pulau Seribu"
+              class="destination-img slide"
+            />
+            <img
+              src="pulau-seribu3.jpg"
+              alt="Pulau Seribu"
+              class="destination-img slide"
+            />
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+          <h4 class="destination-title">Pulau Seribu</h4>
+          <p class="destination-info">
+            Kumpulan pulau yang indah dengan pantai berpasir putih dan air
+            jernih.
+          </p>
+          <p class="promotion-text">
+            Dikenal dengan keindahan pantai berpasir putih dan air jernih, Pulau
+            Seribu menawarkan ketenangan dan keindahan alam yang menawan .
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">&copy; 2025 D'HAF Official</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
